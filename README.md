@@ -143,9 +143,6 @@ Settings are stored in `~/.config/tiles/settings.toml`. Toggle sidebar sections,
 
 ## License
 
-This project is dual-licensed:
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
-- **AGPL-3.0-only** — See [LICENSE](LICENSE) for the full text. This is the default license for open source use.
-- **Commercial License** — For organizations that prefer not to comply with AGPLv3's source disclosure requirements. Contact the maintainer for licensing terms.
-
-This project is released under AGPL-3.0-only; no CLA is in effect.
+This project is licensed under the MIT License; no CLA is in effect.
