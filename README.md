@@ -146,3 +146,7 @@ Settings are stored in `~/.config/tiles/settings.toml`. Toggle sidebar sections,
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
 This project is licensed under the MIT License; no CLA is in effect.
+
+---
+
+More open-source tools and Rust crates by Dracon: [dracon.uk/crates](https://dracon.uk/crates)
